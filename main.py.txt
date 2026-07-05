@@ -1,0 +1,9 @@
+number = 8
+
+if number % 2 == 0:
+    if number > 5:
+        print("Even and greater than 5")
+    else:
+        print("Even and 5 or less")
+else:
+    print("Odd")
